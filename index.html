@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<!-- mouse glow -->
+<div class="cursor-glow" id="glow"></div>
+
+<div class="layout">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <h1>Arya</h1>
+        <p>IT Student</p>
+
+        <nav>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="content">
+
+        <section id="about">
+            <h2>About</h2>
+            <p>
+                An IT student learning programming slowly and carefully through
+                small projects. Exploring Python, backend basics and databases
+                while improving fundamentals step by step.
+            </p>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+            <ul>
+                <li>CLI Calculator</li>
+                <li>To-Do Manager</li>
+                <li>News Scraper</li>
+                <li>Flask API</li>
+                <li>CSV Data Analysis</li>
+            </ul>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <div class="skills">
+                <span>Python</span>
+                <span>Java</span>
+                <span>DSA</span>
+                <span>DBMS</span>
+                <span>Flask</span>
+                <span>HTML CSS</span>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <form action="/contact" method="post">
+                <input type="text" name="name" placeholder="Your Name">
+                <textarea name="message" placeholder="Message"></textarea>
+                <button>Send</button>
+            </form>
+        </section>
+
+    </div>
+</div>
+
+<script>
+const glow=document.getElementById("glow");
+document.addEventListener("mousemove",e=>{
+    glow.style.left=e.clientX+"px";
+    glow.style.top=e.clientY+"px";
+});
+</script>
+
+</body>
+</html>

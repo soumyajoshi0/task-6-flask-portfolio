@@ -1,0 +1,129 @@
+/* ===== DARK SOFT GRADIENT ===== */
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:linear-gradient(120deg,#1f2933,#374151,#1f2933);
+    color:#f3f4f6;
+}
+
+/* ===== MOUSE GLOW ===== */
+.cursor-glow{
+    position:fixed;
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    background:radial-gradient(circle,#ffffff55,transparent 70%);
+    pointer-events:none;
+    transform:translate(-50%,-50%);
+    filter:blur(30px);
+    z-index:0;
+}
+
+/* ===== LAYOUT ===== */
+.layout{
+    display:flex;
+    min-height:100vh;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar{
+    width:260px;
+    padding:40px;
+    background:rgba(0,0,0,0.25);
+    backdrop-filter:blur(12px);
+    border-right:1px solid rgba(255,255,255,0.1);
+}
+
+.sidebar h1{
+    margin-bottom:5px;
+}
+
+.sidebar p{
+    color:#cbd5e1;
+    margin-bottom:30px;
+}
+
+.sidebar nav a{
+    display:block;
+    margin:12px 0;
+    text-decoration:none;
+    color:#f3f4f6;
+    transition:.2s;
+}
+
+.sidebar nav a:hover{
+    color:#a5b4fc;
+    padding-left:6px;
+}
+
+/* ===== CONTENT ===== */
+.content{
+    flex:1;
+    padding:60px;
+    max-width:900px;
+}
+
+/* ===== SECTIONS ===== */
+section{
+    margin-bottom:60px;
+}
+
+h2{
+    margin-bottom:10px;
+    color:#a5b4fc;
+}
+
+/* ===== TEXT ===== */
+p{
+    line-height:1.7;
+    color:#e5e7eb;
+}
+
+ul{
+    padding-left:20px;
+    line-height:1.8;
+}
+
+/* ===== SKILLS ===== */
+.skills span{
+    display:inline-block;
+    border:1px solid rgba(255,255,255,0.2);
+    padding:6px 14px;
+    margin:5px;
+    border-radius:20px;
+    background:rgba(255,255,255,0.08);
+}
+
+/* ===== FORM ===== */
+form input,
+form textarea{
+    width:100%;
+    padding:10px;
+    margin-top:10px;
+    border-radius:6px;
+    border:1px solid rgba(255,255,255,0.2);
+    background:rgba(0,0,0,0.2);
+    color:white;
+}
+
+form button{
+    margin-top:12px;
+    padding:10px 20px;
+    border:none;
+    background:#6366f1;
+    color:white;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:900px){
+    .layout{
+        flex-direction:column;
+    }
+    .sidebar{
+        width:100%;
+        border-right:none;
+        border-bottom:1px solid rgba(255,255,255,0.1);
+    }
+}
